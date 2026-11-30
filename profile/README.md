@@ -14,6 +14,7 @@ We run Quake III Arena servers with the OSP mod: **Duel**, **Team Deathmatch**,
 | [dwc-hp](https://github.com/doomwarriors-clan/dwc-hp) | The clan homepage. It shows the servers' demos and game statistics. | – |
 | q3-servers *(private)* | The deployment of the four servers with Docker Compose. | – |
 | etqw-server *(private)* | The deployment of the Enemy Territory: Quake Wars server with Docker Compose | - |
+| [openETQW](https://github.com/doomwarriors-clan/openETQW) | native 64-bit engine for Enemy Territory: Quake Wars | [jm2/openETQW](https://github.com/jm2/openETQW) | 
 | [qbot](https://github.com/doomwarriors-clan/qbot) | Discord bot with live stats of matches on the doomwarriors servers and overall stats from the doomwarriors.de homepage. | Heavily modified from [QBot](https://github.com/andreagiavatto/QBot) |
 | [dwc-bots](https://github.com/doomwarriors-clan/dwc-bots) | The original Quake 3 bots with new weights and new names, delivered as `zzz_dwc_bots.pk3`. | – |
 | [knecht-q3-bot](https://github.com/doomwarriors-clan/knecht-q3-bot) | A Neural Network trainable bot - right now in PoC phase | [bobbybones-quake](https://github.com/dclark202/bobbybones-quake) |
